@@ -1,4 +1,5 @@
-import type { PackageOrder, User } from "../../types";
+import type { User } from "@/types/user.types.ts";
+import type { PackageOrder } from "@/types/package.types.ts";
 import { useState } from "react";
 import { api } from "../../services/api"; // FIXED
 import Select from "react-select";

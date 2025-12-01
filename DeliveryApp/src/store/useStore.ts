@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import type {AppState} from '../types';
+import type {AppState} from '@/types/user.types';
 
 export const useStore = create<AppState>((set) => ({
     user: null,

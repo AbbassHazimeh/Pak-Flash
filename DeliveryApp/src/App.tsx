@@ -1,6 +1,6 @@
 import React from 'react';
 import { useStore } from './store/useStore';
-import {Navbar} from "./components/Layout/Navbar.tsx";
+import {Navbar} from "./components/layout/Navbar.tsx";
 import {Login} from './components/auth/Login.tsx';
 import {AdminDashboard} from './components/admin/AdminDashboard.tsx';
 import {CustomerDashboard} from './components/customer/CustomerDashboard.tsx';

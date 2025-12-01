@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { useStore } from '../../store/useStore';
-import { api } from '../../services/api';
+import { useStore } from '@/store/useStore';
+import { api } from '@/services/api';
 
 export const Login: React.FC = () => {
     const [username, setUsername] = useState('');
@@ -24,7 +24,7 @@ export const Login: React.FC = () => {
         <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-[#0074CE] to-[#F58220]">
             <div className="bg-white p-8 rounded-lg shadow-2xl w-96">
                 <div className="flex items-center justify-center mb-6">
-                    <img src="../../../public/logo_2.png" alt="Pak Flash Logo" className="h-20 w-auto mr-2"/>
+                    <img src="../../assets/logo_2.png" alt="Pak Flash Logo" className="h-20 w-auto mr-2"/>
                 </div>
                 <div className="space-y-4">
                     <div>

@@ -9,7 +9,7 @@ export const Navbar: React.FC = () => {
         <nav className="bg-white shadow-lg">
             <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                    <img src="../../../public/logo_2.png" alt="Pak Flash Logo" className="h-20 w-auto mr-2"/>
+                    <img src="../../assets/logo_2.png" alt="Pak Flash Logo" className="h-20 w-auto mr-2"/>
                 </div>
                 <div className="flex items-center gap-4">
           <span className="text-sm text-white px-2 py-2.5 rounded bg-[#F58220] font-bold">

@@ -1,11 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { Package, Truck, Users, FileUp } from 'lucide-react';
 import { api } from '../../services/api';
-import type {User, PackageOrder} from '../../types';
-import { getStatusColor } from '../../utils/statuscolors.ts';
+import { getStatusColor } from '@utils/statuscolors';
 import {TripManagement}  from './TripManagement.tsx';
 import { ImportUsers } from './ImportUsers';
 import Select from 'react-select';
+import type {PackageOrder} from "@/types/package.types.ts";
+import type {User} from "@/types/user.types.ts";
+
 export const AdminDashboard: React.FC = () => {
 
     const [view, setView] = useState<'packages' | 'users' | 'trips' | 'import'>('packages');
@@ -32,7 +34,6 @@ export const AdminDashboard: React.FC = () => {
                     setPackages(packagesData);
                 }
 
-                // Fetch customers and delivery men for dropdowns/trips
                 const [custData, delData] = await Promise.all([
                     api.getAllCustomers(),
                     api.getAllDeliveryMen(),
@@ -45,7 +46,7 @@ export const AdminDashboard: React.FC = () => {
         };
 
         fetchInitialData();
-    }, []); // empty dependency = runs once on mount
+    }, []);
 
     const loadData = async () => {
         try {
@@ -77,7 +78,6 @@ export const AdminDashboard: React.FC = () => {
             const created = await api.createPackage(packageData);
             setPackages((prev) => [created, ...prev]);
 
-            // reset form
             setNewPackageName('');
             setSelectedCustomerId('');
         } catch (err) {

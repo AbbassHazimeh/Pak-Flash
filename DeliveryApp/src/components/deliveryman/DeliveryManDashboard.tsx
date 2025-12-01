@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Truck, CheckCircle, Play, Flag } from 'lucide-react';
 import { useStore } from '../../store/useStore';
 import { api } from '../../services/api';
-import type {DeliveryTrip} from '../../types';
+import type {DeliveryTrip} from '@/types/trip.types.ts';
 import { getStatusColor } from '../../utils/statuscolors.ts';
 
 export const DeliveryManDashboard: React.FC = () => {

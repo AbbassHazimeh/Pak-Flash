@@ -1,6 +1,6 @@
 import {useStore} from "../../store/useStore.ts";
 import {useEffect, useState} from "react";
-import type {PackageOrder} from "../../types";
+import type {PackageOrder} from "@/types/package.types.ts";
 import {api} from "../../services/api.tsx";
 import {CheckCircle, Package} from "lucide-react";
 
